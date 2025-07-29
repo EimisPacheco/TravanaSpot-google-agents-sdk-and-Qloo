@@ -1,0 +1,219 @@
+[
+    {
+        "name": "_id",
+        "type": "STRING",
+        "mode": "REQUIRED"
+    },
+    {
+        "name": "name",
+        "type": "STRING",
+        "mode": "REQUIRED"
+    },
+    {
+        "name": "price",
+        "type": "FLOAT",
+        "mode": "REQUIRED"
+    },
+    {
+        "name": "review_scores",
+        "type": "RECORD",
+        "mode": "NULLABLE",
+        "fields": [
+            {
+                "name": "review_scores_rating",
+                "type": "FLOAT",
+                "mode": "NULLABLE"
+            }
+        ]
+    },
+    {
+        "name": "number_of_reviews",
+        "type": "INTEGER",
+        "mode": "REQUIRED"
+    },
+    {
+        "name": "bedrooms",
+        "type": "INTEGER",
+        "mode": "REQUIRED"
+    },
+    {
+        "name": "bathrooms",
+        "type": "FLOAT",
+        "mode": "REQUIRED"
+    },
+    {
+        "name": "accommodates",
+        "type": "INTEGER",
+        "mode": "REQUIRED"
+    },
+    {
+        "name": "address",
+        "type": "RECORD",
+        "mode": "NULLABLE",
+        "fields": [
+            {
+                "name": "location",
+                "type": "RECORD",
+                "mode": "NULLABLE",
+                "fields": [
+                    {
+                        "name": "coordinates",
+                        "type": "FLOAT",
+                        "mode": "REPEATED"
+                    }
+                ]
+            },
+            {
+                "name": "market",
+                "type": "STRING",
+                "mode": "NULLABLE"
+            },
+            {
+                "name": "country",
+                "type": "STRING",
+                "mode": "NULLABLE"
+            }
+        ]
+    },
+    {
+        "name": "amenities",
+        "type": "STRING",
+        "mode": "REPEATED"
+    },
+    {
+        "name": "images",
+        "type": "RECORD",
+        "mode": "NULLABLE",
+        "fields": [
+            {
+                "name": "picture_url",
+                "type": "STRING",
+                "mode": "NULLABLE"
+            }
+        ]
+    },
+    {
+        "name": "listing_url",
+        "type": "STRING",
+        "mode": "NULLABLE"
+    },
+    {
+        "name": "summary",
+        "type": "STRING",
+        "mode": "NULLABLE"
+    },
+    {
+        "name": "property_type",
+        "type": "STRING",
+        "mode": "NULLABLE"
+    },
+    {
+        "name": "room_type",
+        "type": "STRING",
+        "mode": "NULLABLE"
+    },
+    {
+        "name": "minimum_nights",
+        "type": "INTEGER",
+        "mode": "NULLABLE"
+    },
+    {
+        "name": "cancellation_policy",
+        "type": "STRING",
+        "mode": "NULLABLE"
+    },
+    {
+        "name": "cleaning_fee",
+        "type": "FLOAT",
+        "mode": "NULLABLE"
+    },
+    {
+        "name": "host",
+        "type": "RECORD",
+        "mode": "NULLABLE",
+        "fields": [
+            {
+                "name": "name",
+                "type": "STRING",
+                "mode": "NULLABLE"
+            },
+            {
+                "name": "picture_url",
+                "type": "STRING",
+                "mode": "NULLABLE"
+            },
+            {
+                "name": "response_rate",
+                "type": "FLOAT",
+                "mode": "NULLABLE"
+            },
+            {
+                "name": "response_time",
+                "type": "STRING",
+                "mode": "NULLABLE"
+            },
+            {
+                "name": "host_name",
+                "type": "STRING",
+                "mode": "NULLABLE"
+            },
+            {
+                "name": "host_picture_url",
+                "type": "STRING",
+                "mode": "NULLABLE"
+            },
+            {
+                "name": "host_response_rate",
+                "type": "FLOAT",
+                "mode": "NULLABLE"
+            },
+            {
+                "name": "host_response_time",
+                "type": "STRING",
+                "mode": "NULLABLE"
+            },
+            {
+                "name": "host_about",
+                "type": "STRING",
+                "mode": "NULLABLE"
+            },
+            {
+                "name": "host_location",
+                "type": "STRING",
+                "mode": "NULLABLE"
+            },
+            {
+                "name": "host_is_superhost",
+                "type": "BOOLEAN",
+                "mode": "NULLABLE"
+            }
+        ]
+    },
+    {
+        "name": "reviews",
+        "type": "RECORD",
+        "mode": "REPEATED",
+        "fields": [
+            {
+                "name": "comments",
+                "type": "STRING",
+                "mode": "NULLABLE"
+            },
+            {
+                "name": "date",
+                "type": "TIMESTAMP",
+                "mode": "NULLABLE"
+            },
+            {
+                "name": "reviewer_name",
+                "type": "STRING",
+                "mode": "NULLABLE"
+            },
+            {
+                "name": "reviewer_id",
+                "type": "STRING",
+                "mode": "NULLABLE"
+            }
+        ]
+    }
+]
